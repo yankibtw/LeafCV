@@ -1,0 +1,125 @@
+{
+  "source": "leaves.zip",
+  "seed": 42,
+  "size": 160,
+  "count_input": 7221,
+  "usable_originals": 7214,
+  "audit": {
+    "exact_duplicate": 7
+  },
+  "groups": 7214,
+  "raw_by_class": {
+    "Apple_Black_rot": 620,
+    "Apple_healthy": 1640,
+    "Apple_rust": 275,
+    "Apple_scab": 629,
+    "Grape_Black_rot": 1178,
+    "Grape_Esca": 1382,
+    "Grape_healthy": 422,
+    "Grape_spot": 1075
+  },
+  "splits": {
+    "val": 1081,
+    "train": 5052,
+    "test": 1081
+  },
+  "train_by_class": {
+    "Apple_Black_rot": {
+      "train": 434,
+      "val": 93,
+      "test": 93
+    },
+    "Apple_healthy": {
+      "train": 1143,
+      "val": 245,
+      "test": 245
+    },
+    "Apple_rust": {
+      "train": 193,
+      "val": 41,
+      "test": 41
+    },
+    "Apple_scab": {
+      "train": 441,
+      "val": 94,
+      "test": 94
+    },
+    "Grape_Black_rot": {
+      "train": 824,
+      "val": 177,
+      "test": 177
+    },
+    "Grape_Esca": {
+      "train": 968,
+      "val": 207,
+      "test": 207
+    },
+    "Grape_healthy": {
+      "train": 296,
+      "val": 63,
+      "test": 63
+    },
+    "Grape_spot": {
+      "train": 753,
+      "val": 161,
+      "test": 161
+    }
+  },
+  "train_augmented": 4556,
+  "train_total": 9608,
+  "train_target": 1201,
+  "features_count": 139,
+  "feature_groups": {
+    "col_": 87,
+    "shape_": 7,
+    "spot_": 18,
+    "tex_": 27
+  },
+  "formats": {
+    ".jpg": 7214
+  },
+  "resolutions": {
+    "256x256": 7214
+  },
+  "segmentation": {
+    "chroma": 7209,
+    "border_distance": 5
+  },
+  "small_masks": 0,
+  "samples": [
+    {
+      "label": "Apple_healthy",
+      "image_id": "images/Apple/Apple_healthy/image (302).JPG",
+      "folder": "figures/samples/sample_1"
+    },
+    {
+      "label": "Apple_rust",
+      "image_id": "images/Apple/Apple_rust/image (111).JPG",
+      "folder": "figures/samples/sample_2"
+    },
+    {
+      "label": "Grape_Black_rot",
+      "image_id": "images/Grape/Grape_Black_rot/image (603).JPG",
+      "folder": "figures/samples/sample_3"
+    }
+  ],
+  "illustrated_image": "images/Apple/Apple_rust/image (111).JPG",
+  "errors": 18,
+  "demo": {
+    "image_id": "images/Apple/Apple_rust/image (1).JPG",
+    "label": "Apple_rust",
+    "predicted": "Apple_rust",
+    "confidence": 0.9772145734302842,
+    "damage": 0.01269841,
+    "spots": 8.0,
+    "area": 0.34453125
+  },
+  "versions": {
+    "python": "3.13.14",
+    "numpy": "2.4.4",
+    "scipy": "1.16.3",
+    "sklearn": "1.7.2",
+    "pillow": "12.0.0"
+  },
+  "source_sha256": "78f240c04d3e4358c4c2836962922b0a34bbbe910e249957f02991593c1b57a9"
+}

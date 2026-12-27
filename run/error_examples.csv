@@ -1,0 +1,6 @@
+﻿image_id,label,predicted,confidence,damage,spots,area,pair_count
+images/Grape/Grape_Black_rot/image (643).JPG,Grape_Black_rot,Grape_Esca,0.6658260192492318,0.07686957,35.0,0.56152344,4
+images/Grape/Grape_Esca/image (1294).JPG,Grape_Esca,Grape_Black_rot,0.6301370938244447,0.21726763,36.0,0.50808594,4
+images/Apple/Apple_healthy/image (1323).JPG,Apple_healthy,Apple_scab,0.6079356647978732,0.02102326,8.0,0.41992188,2
+images/Apple/Apple_scab/image (160).JPG,Apple_scab,Apple_rust,0.6939207862174236,0.04586297,18.0,0.41734375,2
+images/Apple/Apple_Black_rot/image (196).JPG,Apple_Black_rot,Grape_Esca,0.9519022760383252,0.10139518,25.0,0.43957031,1

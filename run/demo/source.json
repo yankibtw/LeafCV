@@ -1,0 +1,10 @@
+{
+  "image_id": "images/Apple/Apple_rust/image (1).JPG",
+  "label": "Apple_rust",
+  "predicted": "Apple_rust",
+  "confidence": 0.9772145734302842,
+  "damage": 0.01269841,
+  "spots": 8.0,
+  "area": 0.34453125,
+  "file": "leaf.jpg"
+}
